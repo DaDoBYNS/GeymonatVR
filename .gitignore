@@ -1,0 +1,75 @@
+# ========== UNITY CORE ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Unity crash reports
+sysinfo.txt
+mono_crash.*
+
+# Memory & recordings
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Auto-generated visual scripting
+Assets/Unity.VisualScripting.Generated/
+
+# Addressables cache
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa*
+
+# Rider / Visual Studio
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+
+# JetBrains plugin
+Assets/Plugins/Editor/JetBrains*
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ========== META QUEST XR SPECIFIC ==========
+# Ignore generated Meta XR cache & platform data
+Assets/MetaXR/*/Generated/
+Assets/Oculus/*/Generated/
+
+# Ignore Oculus shader cache
+OculusShaderCache/
+*.oculus
+
+# Ignore il file AndroidManifest generato
+Library/PackageCache/com.meta.xr.sdk*/Plugins/Android/AndroidManifest.xml
+
+# Ignore OpenXR package settings autogenerati (NON le vere impostazioni in ProjectSettings!)
+Assets/XR/Settings/OpenXRPackageSettings.asset
+Assets/XR/Settings/OpenXRPackageSettings.asset.meta
+
+# ========== OS SPECIFIC ==========
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
